@@ -325,25 +325,27 @@ MVP 完成后至少满足：
 
 ## 14. 仓库规划
 
-| 仓库/目录 | 本地目录 | 说明 |
+| 仓库 | 本地目录 | 说明 |
 | --- | --- | --- |
-| `myproject-docs` | `D:\myproject\docs` | 项目开发文档 |
-| `myproject-frontend` | `D:\myproject\frontend` | Vue 3 Monorepo 前端 |
-| `myproject-backend` | `D:\myproject\backend` | Go/Gin 后端服务 |
+| `KnowledgeOS_docs` | `D:\myproject\docs` | 项目开发文档 |
+| `KnowledgeOS_frontend` | `D:\myproject\frontend` | Vue 3 Monorepo 前端 |
+| `KnowledgeOS_backend` | `D:\myproject\backend` | Go/Gin 后端服务 |
 
 ## 15. 当前已确认信息
 
 - 项目练习重点：后端开发
-- 前端技术栈：Vue 3、TypeScript、Element Plus、Monorepo
-- 后端技术栈：Go 1.27、Gin、GORM、MySQL
 - 项目方向：AI 知识库与自动化内容处理平台
+- 前端技术栈：Vue 3、TypeScript、Element Plus、pnpm Monorepo
+- 后端技术栈：Go 1.27、Gin、GORM、MySQL
 - 代码托管：GitHub 个人帐号
 - 仓库可见性：公开
 - 授权方式：不使用 GitHub CLI，优先通过 Git Credential Manager 完成 OAuth 授权
+- 三个远程仓库已创建并完成首次推送
+- 前端骨架、后端骨架和健康检查联调已完成
 
 ## 16. 待确认事项
 
-- 项目正式名称是否使用 `KnowledgeOS`
+- 项目正式名称是否长期使用 `KnowledgeOS`
 - AI 服务提供方和模型选型
 - 文件存储方式：本地存储、MinIO 或云对象存储
 - 向量检索方案：MySQL 向量能力、pgvector、Qdrant 或 Milvus
@@ -352,9 +354,9 @@ MVP 完成后至少满足：
 
 ## 17. 推荐下一步
 
-1. 根据本文档更新 `02-requirements.md`，拆出 MVP 功能需求。
-2. 根据本文档更新 `03-architecture.md`，替换原来的 Node.js 后端假设。
-3. 设计第一版数据库表结构和 API 清单。
-4. 初始化 Go 后端工程，完成健康检查、配置加载、日志和数据库连接。
-5. 初始化前端 Monorepo，实现登录页和基础布局。
-6. 完成第一个端到端闭环：登录后创建一篇笔记并保存到 MySQL。
+1. 实现后端注册、登录、刷新 Token 和 JWT 认证中间件。
+2. 在注册事务中创建用户、个人空间和 owner 成员关系。
+3. 实现前端登录状态管理、路由守卫和认证接口联调。
+4. 实现笔记 CRUD、分页、关键词搜索和空间隔离。
+5. 将前端笔记原型替换为真实 API 数据。
+6. 接入 Markdown 编辑预览、文件夹、标签和 AI 摘要。

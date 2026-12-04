@@ -3,9 +3,9 @@
 ## 1. 仓库结构
 
 ```text
-myproject-docs       开发文档
-myproject-frontend   前端代码
-myproject-backend    后端代码
+KnowledgeOS_docs       开发文档
+KnowledgeOS_frontend   前端代码
+KnowledgeOS_backend    后端代码
 ```
 
 ## 2. 分支约定
