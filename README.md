@@ -25,7 +25,7 @@
 
 ```text
 D:\myproject\
-  docs\       # 本仓库：开发文档
-  frontend\   # 后续创建：前端仓库
-  backend\    # 后续创建：后端仓库
+  docs\       # 本仓库：开发文档 (https://github.com/yaotw718/KnowledgeOS_docs.git)
+  frontend\   # 后续创建：前端仓库 https://github.com/yaotw718/KnowledgeOS_frontend.git
+  backend\    # 后续创建：后端仓库 https://github.com/yaotw718/KnowledgeOS_backend.git
 ```
